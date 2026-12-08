@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-02T12:18:51+00:00",
-  "finished_at": "2026-12-02T12:18:51+00:00",
+  "started_at": "2026-12-08T07:22:20+00:00",
+  "finished_at": "2026-12-08T07:22:21+00:00",
   "latest_eia_week": "2026-11-30",
   "mode": "pooled",
   "series": 12,
   "forecasts": 48,
-  "us_gasoline_4w": 3.239
+  "us_gasoline_4w": 3.259
 }
